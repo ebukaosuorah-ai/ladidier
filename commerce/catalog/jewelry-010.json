@@ -1,0 +1,36 @@
+{
+  "currency": "USD",
+  "previewOnly": true,
+  "inventoryVerified": false,
+  "nextCursor": "eyJsYXN0X2lkIjo4NTM5NTE1NjE3NDE1LCJsYXN0X3ZhbHVlIjoiODUzOTUxNTYxNzQxNSJ9",
+  "products": [
+    {
+      "id": "gid://shopify/Product/8539515617415",
+      "title": "Bridal Rhinestone Zircon Earring Necklace",
+      "handle": "bridal-rhinestone-zircon-earring-necklace",
+      "description": "Overview: 100% new design and high quality Must-have for fashion women Have a beautiful appearance Specifications: Material: alloy Treatment process: inlaid diamond Suitable gift giving occasions: wedding Color: thick silver white zircon necklace+ear pin, KC gold white zirconium necklace+ear pin antique gold transparent black zirconium necklace+ear pin Package Content: 1 Pair * Earring+1* Necklace",
+      "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0711/9326/4263/files/9762e377-73ec-4438-95aa-913d7afbbb27.jpg?v=1782832074",
+        "altText": "Bridal Rhinestone Zircon Earring Necklace LaDidier Jewelry"
+      },
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/44490348363911",
+          "title": "Gold white",
+          "price": "32.56"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/44490348396679",
+          "title": "Silver white",
+          "price": "32.56"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/44490348429447",
+          "title": "Transparent black",
+          "price": "32.56"
+        }
+      ],
+      "moreVariants": false
+    }
+  ]
+}
